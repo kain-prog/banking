@@ -3,8 +3,6 @@ package com.banking.domain.model.account;
 import java.math.BigDecimal;
 import java.util.UUID;
 
-import com.banking.adapter.out.persistence.entity.account.AccountType;
-
 import lombok.Getter;
 
 

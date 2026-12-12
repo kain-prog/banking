@@ -3,6 +3,8 @@ package com.banking.adapter.out.persistence.entity.account;
 import java.math.BigDecimal;
 import java.util.UUID;
 
+import com.banking.domain.model.account.AccountType;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
