@@ -6,11 +6,9 @@ import java.util.UUID;
 import com.banking.adapter.out.persistence.entity.account.AccountType;
 
 import lombok.Getter;
-import lombok.Setter;
 
 
 @Getter
-@Setter
 public class Account {
 
     private UUID id;
