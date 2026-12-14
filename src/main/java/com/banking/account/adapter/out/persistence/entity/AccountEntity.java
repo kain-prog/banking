@@ -1,9 +1,9 @@
-package com.banking.adapter.out.persistence.entity.account;
+package com.banking.account.adapter.out.persistence.entity;
 
 import java.math.BigDecimal;
 import java.util.UUID;
 
-import com.banking.domain.model.account.AccountType;
+import com.banking.account.domain.model.AccountType;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

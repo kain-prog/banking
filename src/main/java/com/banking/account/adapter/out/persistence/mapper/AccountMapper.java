@@ -1,9 +1,9 @@
-package com.banking.adapter.out.persistence.mapper;
+package com.banking.account.adapter.out.persistence.mapper;
 
 import org.springframework.stereotype.Component;
 
-import com.banking.adapter.out.persistence.entity.account.AccountEntity;
-import com.banking.domain.model.account.Account;
+import com.banking.account.adapter.out.persistence.entity.AccountEntity;
+import com.banking.account.domain.model.Account;
 
 @Component
 public class AccountMapper {
