@@ -27,6 +27,7 @@ public class AccountMapper {
         if (domain == null) return null;
 
         AccountEntity entity = new AccountEntity();
+        entity.setId(domain.getId());
         entity.setAccountNumber(domain.getAccountNumber());
         entity.setAccountHolderName(domain.getAccountHolderName());
         entity.setAccountType(domain.getAccountType());

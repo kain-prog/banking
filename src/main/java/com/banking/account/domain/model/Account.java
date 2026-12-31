@@ -25,6 +25,15 @@ public class Account {
         this.version = version;
     }
 
+    public void generateAccountNumber() {
+        UUID id = UUID.randomUUID();
+        this.accountNumber = id.toString().substring(0, 20);
+    }
+
+    public void updateHolderName(String accountHolderName) {
+        this.accountHolderName = accountHolderName;
+    }
+
     public void debit() {
 
     }
@@ -32,6 +41,4 @@ public class Account {
     public void credit() {
 
     }
-    
-
 }
